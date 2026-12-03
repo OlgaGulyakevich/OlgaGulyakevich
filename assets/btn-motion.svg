@@ -2,7 +2,8 @@
   <!-- Пять слоёв одного источника света — visual/raised-surface.md, тёмный рецепт.
        На тёмной заливке роль «ринга в тон» играет не цвет, а белый свет 8%; волосок не нужен.
        Цвета из Motion Passport, чёрная обложка: заливка #353439, подпись #D2D6E0 — холодный серый, поднят с паспортного #ABB0C1 ради 14px кегля (8.6:1).
-       Холст = плашка + запас под тень со всех сторон: 3×blur=12, +dy вниз. Обрежешь — срежешь тень. -->
+       Холст = плашка + запас под тень со всех сторон: 3×blur=12, +dy вниз. Обрежешь — срежешь тень.
+       Стрелка розовая с 03.12.2026: акцент её обложки и сайта, тон Джоша hsl(333 100% 52%) поднят до 60% (#FF3392) ради контраста 3:1 на угле. -->
   <defs>
     <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#45444A"/>
@@ -42,5 +43,5 @@
   </g>
 
   <text x="108.25" y="36.5" text-anchor="middle" font-family="'Segoe UI',Verdana,Geneva,'DejaVu Sans',sans-serif" font-size="14" font-weight="600" letter-spacing="0.4" fill="#D2D6E0">Motion catalog</text>
-  <path d="M177.75 32.5h13m-3.4-3.4 3.4 3.4-3.4 3.4" fill="none" stroke="#D2D6E0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M177.75 32.5h13m-3.4-3.4 3.4 3.4-3.4 3.4" fill="none" stroke="#FF3392" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
